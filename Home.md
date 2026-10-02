@@ -1,14 +1,15 @@
 The **Social Media Macroscope (SMM)** is an open-source science gateway from NCSA that makes social media data collection, analytics, and visualization accessible to researchers and students of all levels of expertise.
 
+> **No hosted instance (as of October 2026):** the public SMILE Playground (`smile.smm.ncsa.illinois.edu`), SMM Clowder (`clowder.smm.ncsa.illinois.edu`), and the NCSA-hosted deployments have been taken offline. There is currently no public SMILE service to log in to. The source code and Docker images are still available, so you can run the full stack yourself with [Docker Compose](Run-SMILE-with-Docker-Compose) or [Kubernetes and Helm](Deploy-SMILE-on-Kubernetes-with-Helm).
+
 - **Landing page:** <https://smm.ncsa.illinois.edu> (source: [ncsa/standalone-smm-landing](https://github.com/ncsa/standalone-smm-landing))
-- **Try SMILE:** the [SMILE Playground](https://smile.smm.ncsa.illinois.edu) offers temporary space for experimentation; no data is kept beyond a day.
 - **Contact:** [smm@lists.illinois.edu](mailto:smm@lists.illinois.edu)
 
 ## Tools
 
 **SMILE (Social Media Intelligence and Learning Environment)** is one platform for social media data ingestion, analysis, and sharing. It collects real-time and historical data from Twitter, Reddit, and YouTube, and runs sentiment analysis, phrase mining, named entity recognition, topic modeling, machine learning classification, and network analysis on it.
 
-**SMM Clowder** is a [Clowder](https://clowder.smm.ncsa.illinois.edu/) instance integrated with SMILE. SMILE can upload analysis outputs to Clowder so you can share, visualize, and manage access to them with collaborators.
+**Clowder integration:** SMILE can upload analysis outputs to a [Clowder](https://github.com/clowder-framework/clowder) instance so you can share, visualize, and manage access to them with collaborators. The hosted SMM Clowder instance is offline, so to use this feature, point a self-hosted SMILE at your own Clowder server (see the Clowder add-on in [Run SMILE with Docker Compose](Run-SMILE-with-Docker-Compose#2-configure-the-environment)).
 
 **Legacy: BAE (Brand Analytics Environment)** compared the machine-learned personalities of Twitter users with those of consumer brands. It is not currently offered. Its Docker image is still on [Docker Hub](https://hub.docker.com/u/socialmediamacroscope) and its compose file is at [`smm-deployment/docker/bae`](https://github.com/ncsa/smm-deployment/tree/develop/docker/bae), but it depended on IBM Watson Personality Insights, which IBM has retired.
 

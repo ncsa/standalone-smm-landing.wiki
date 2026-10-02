@@ -1,5 +1,7 @@
 Answers to questions the SMM team has received from users. If your question isn't here, email [smm@lists.illinois.edu](mailto:smm@lists.illinois.edu).
 
+> The hosted SMILE Playground and NCSA deployments are offline (as of October 2026). The answers below apply to any SMILE instance, including one you [run yourself](Run-SMILE-with-Docker-Compose).
+
 - [General](#general)
   - [Where can I learn how to use the tools?](#where-can-i-learn-how-to-use-the-tools)
   - [How is my data kept safe?](#how-is-my-data-kept-safe)
@@ -14,13 +16,13 @@ Answers to questions the SMM team has received from users. If your question isn'
 
 ### Where can I learn how to use the tools?
 
-Watch the [SMILE overview video](https://www.youtube.com/watch?v=ySb-8TwJ0Ds), then try things out in the [SMILE Playground](https://smile.smm.ncsa.illinois.edu). Our publications describe the design and intended use of the tools in more depth; see [Cite our work](Home#cite-our-work).
+Watch the [SMILE overview video](https://www.youtube.com/watch?v=ySb-8TwJ0Ds). Then, since there is no hosted instance, start your own with [Run SMILE with Docker Compose](Run-SMILE-with-Docker-Compose) and try things out. Our publications describe the design and intended use of the tools in more depth; see [Cite our work](Home#cite-our-work).
 
 ### How is my data kept safe?
 
-Please read the [Privacy Policy](https://smile.smm.ncsa.illinois.edu/privacy-policy) and the University of Illinois [Terms of Use](https://www.vpaa.uillinois.edu/resources/terms_of_use). The system must not be used commercially without first speaking with the university.
+When you run SMILE yourself, all collected data and results stay in your own deployment's storage (the MinIO volume on your machine or cluster), under your control. Each SMILE instance shows its privacy policy at `/privacy-policy`. SMILE is also governed by the University of Illinois [Terms of Use](https://www.vpaa.uillinois.edu/resources/terms_of_use), and it must not be used commercially without first speaking with the university.
 
-The public SMILE Playground is intended for experimentation: data stored there is removed after a day. If you need to keep data under your own control, you can run SMILE on your own infrastructure; see [Run SMILE with Docker Compose](Run-SMILE-with-Docker-Compose) or [Deploy SMILE on Kubernetes with Helm](Deploy-SMILE-on-Kubernetes-with-Helm).
+Data you collect from social media platforms remains subject to those platforms' terms of service. See [Why does SMILE ask me to authorize my Twitter or Reddit account?](#why-does-smile-ask-me-to-authorize-my-twitter-or-reddit-account)
 
 ## SMILE
 
@@ -46,7 +48,7 @@ The full message looks like:
 
 SMILE couldn't reach its data server, the component that talks to the social media platform APIs.
 
-**On a hosted SMILE instance**, this usually means the connection was unstable or the request was very large. End your session, start a new one, and retry with the default settings (don't open **Advanced**). You won't lose existing data. If it keeps happening, email us with:
+**If the deployment is otherwise working**, this usually means the connection was unstable or the request was very large. End your session, start a new one, and retry with the default settings (don't open **Advanced**). You won't lose existing data. If it keeps happening, email us with:
 - the keyword you searched,
 - the source (tweets, Twitter timeline, Reddit posts, or Reddit comments),
 - how many posts you requested,

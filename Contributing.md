@@ -2,9 +2,8 @@ SMM is built on open-source libraries and algorithms, is fully open source, and 
 
 ## Getting started
 
-1. **Use the tools.** Try the [SMILE Playground](https://smile.smm.ncsa.illinois.edu) to get a feel for the workflow from collecting data, through analysis, to sharing results.
-2. **Run it locally.** Follow [Run SMILE with Docker Compose](Run-SMILE-with-Docker-Compose) to bring up the full stack on your machine.
-3. **Pick a repository.**
+1. **Run it locally.** There is no hosted instance anymore (the SMILE Playground and NCSA deployments are offline), so follow [Run SMILE with Docker Compose](Run-SMILE-with-Docker-Compose) to bring up the full stack on your machine. Then use it end to end, from collecting data, through analysis, to exporting results, to get a feel for the workflow.
+2. **Pick a repository.**
 
 | Repository | What's in it | Language |
 |---|---|---|
